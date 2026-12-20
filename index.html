@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>عالم السباكة</title>
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="lock">
+<div id="login"><div class="card lg"><h2 style="text-align:center;margin:0">🔧 عالم السباكة</h2>
+ <div id="lform"><input id="lu" placeholder="اسم المستخدم" autocomplete="username"><input id="lp" type="password" placeholder="كلمة المرور" autocomplete="current-password"><button class="p" id="lbtn">دخول</button><a href="#" id="lforgot">نسيت كلمة مرور المدير؟</a><div id="lmsg" class="hint"></div><div class="hint">تأكد أن لغة الكيبورد إنجليزي، وأن الاسم بدون مسافات.</div></div>
+ <div id="cform" hidden><b>يجب تغيير البيانات الافتراضية</b><input id="cn1" type="password" placeholder="كلمة مرور جديدة (6 أحرف)"><input id="cn2" type="password" placeholder="تأكيد كلمة المرور"><input id="cr" type="password" placeholder="رمز استرجاع جديد (6 أحرف)"><button class="p" id="cbtn">حفظ والدخول</button><div id="cmsg" class="hint"></div></div>
+ <div id="rform" hidden><b>إعادة كلمة مرور المدير</b><input id="fu" placeholder="اسم المدير"><input id="fc" type="password" placeholder="رمز الاسترجاع"><input id="fp" type="password" placeholder="كلمة المرور الجديدة"><button class="p" id="rbtn">إعادة التعيين</button><button id="rback">رجوع</button><div id="rmsg" class="hint"></div></div>
+</div></div>
+<header>🔧 عالم السباكة <span id="who" style="font-size:13px;font-weight:normal"></span> <button id="logout" style="float:left;font-size:13px">تسجيل الخروج</button></header>
+<nav id="nav"></nav>
+<main>
+<section class="v on" id="v-home"><div class="card"><h2 style="text-align:center">🔧 مرحباً بك في عالم السباكة</h2><div class="grid" id="homegrid"></div><p id="homesec" class="hint" style="text-align:center"></p></div></section>
+<section class="v" id="v-disc"><div class="card"><h3>الخصومات</h3>
+ <div class="row"><label>الخصم (F4)</label><input id="disc" type="number" min="0" value="0" style="width:100px"><select id="dtype"><option value="v">قيمة</option><option value="p">%</option></select></div>
+ <div class="row"><button data-q="5">5%</button><button data-q="10">10%</button><button data-q="15">15%</button><button data-q="20">20%</button><button class="d" data-q="0">إلغاء الخصم</button></div>
+ <div class="row"><span>الإجمالي: <b id="sub2">0</b></span><span>الخصم: <b id="dv2">0</b></span><span class="tot">الصافي: <span id="net2">0</span> ج.م</span></div>
+ <div class="hint">يُطبَّق الخصم على الفاتورة الحالية.</div></div></section>
+<section class="v" id="v-inv">
+ <div class="card">
+  <div class="row"><b id="invno"></b><span class="hint" id="invdate"></span></div>
+  <div class="row"><label>العميل</label><select id="cust"></select><label>المندوب</label><select id="rep"></select><input id="nc" placeholder="عميل جديد" style="width:130px"><input id="ncp" placeholder="الهاتف" style="width:100px"><button id="addc">＋ إضافة عميل</button></div>
+  <div class="row"><label>الصنف</label><select id="item"></select><label>الكمية (F3)</label><input id="qty" type="number" min="1" value="1" style="width:80px"><button class="p" id="add">إضافة (Enter)</button></div>
+  <div class="tw"><table><thead><tr><th>#</th><th>الصنف</th><th>الكمية</th><th>السعر</th><th>الإجمالي</th></tr></thead><tbody id="lines"></tbody></table></div>
+  <div class="hint" style="margin-top:8px">الخصم من تبويب الخصومات (F4)</div>
+  <div class="row"><span>الإجمالي: <span id="sub">0</span></span><span>الخصم: <span id="dv">0</span></span><span class="tot">الصافي: <span id="net">0</span> ج.م</span></div>
+  <div class="row noprint"><button id="bnew">شاشة جديدة (F5)</button><button class="p" id="bsave">حفظ الفاتورة (F8)</button><button class="p" id="bsp">حفظ الشاشة وطباعة تلقائية (Shift+F8)</button><button id="bprint">طباعة (F7)</button><select id="paper"><option value="80">طابعة كاشير 80mm</option><option value="58">طابعة كاشير 58mm</option><option value="a4">ورق A4</option></select><button class="d" id="bdel">حذف السطر (Delete)</button></div>
+  <div class="hint">حفظ الفاتورة يخزن نسخة في جهازك. حفظ الشاشة وطباعة تلقائية يخزن النسخة ثم يطبع الفاتورة.</div>
+ </div>
+</section>
+<section class="v" id="v-items"></section>
+<section class="v" id="v-custs"></section>
+<section class="v" id="v-reps"></section>
+<section class="v" id="v-day">
+ <div class="card"><div class="row"><label>التاريخ</label><input type="date" id="dday"><b id="dtot"></b><button class="d" id="jdel">حذف المحدد (Delete)</button></div>
+ <div class="tw"><table><thead><tr><th>رقم</th><th>الوقت</th><th>العميل</th><th>المندوب</th><th>الصافي</th><th></th></tr></thead><tbody id="dbody"></tbody></table></div></div>
+</section>
+<section class="v" id="v-sec"><div class="card"><h3>🛡️ سجل الأمان</h3><p id="secsum" class="hint"></p>
+ <div class="row"><button id="sexp">تصدير السجل</button><button class="d" id="sclr">مسح السجل</button></div>
+ <div class="tw"><table><thead><tr><th>الوقت</th><th>المستخدم</th><th>الحدث</th><th>التفاصيل</th></tr></thead><tbody id="sbody"></tbody></table></div></div></section>
+<section class="v" id="v-users">
+ <div class="card"><h3>إضافة حساب جديد (صلاحية المدير)</h3><div class="row"><input id="nu" placeholder="اسم المستخدم"><input id="np" type="password" placeholder="كلمة المرور"><select id="nr"><option value="user">موظف</option><option value="admin">مدير</option></select><button class="p" id="nadd">إضافة</button></div></div>
+ <div class="card"><h3>الحسابات</h3><div class="tw"><table><thead><tr><th>المستخدم</th><th>الصلاحية</th><th></th></tr></thead><tbody id="ubody"></tbody></table></div></div>
+ <div class="card"><h3>إعدادات المدير</h3><div class="row"><input id="cp" type="password" placeholder="كلمة مرور جديدة لحسابي"><button id="cpb">تغيير كلمة مروري</button></div><div class="row"><input id="rcn" type="password" placeholder="رمز استرجاع جديد"><button id="rcb">حفظ رمز الاسترجاع</button></div><div class="hint">رمز الاسترجاع يُستخدم من صفحة الدخول لإعادة كلمة مرور المدير عند نسيانها.</div></div>
+</section>
+<section class="v" id="v-store">
+ <div class="card">
+  <h3>مكان التخزين</h3>
+  <p>تُحفظ بيانات البرنامج داخل متصفح هذا الجهاز (التخزين المحلي). يمكنك أيضاً اختيار مجلد على الجهاز لتُحفظ فيه نسخة من كل فاتورة تلقائياً (يعمل في كروم وإيدج على الكمبيوتر).</p>
+  <div class="row"><button class="p" id="pick">اختيار مجلد الحفظ</button><span id="folder" class="hint">لم يُحدَّد مجلد</span></div>
+  <div class="row"><button id="exp">تصدير نسخة احتياطية</button><label class="hint">استيراد:</label><input type="file" id="imp" accept=".json"></div>
+  <p id="stats" class="hint"></p>
+ </div>
+</section>
+</main>
+<div id="pt"></div>
+<script src="app.js"></script>
+</body>
+</html>

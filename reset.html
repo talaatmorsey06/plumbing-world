@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>إعادة ضبط حساب المدير</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>body{font-family:Tahoma,Arial,sans-serif;background:#f3f6fa;color:#14263b;display:flex;justify-content:center;padding:24px}
+.c{background:#fff;border:1px solid #d5dde6;border-radius:10px;padding:18px;max-width:420px;width:100%}button{font:inherit;padding:9px 14px;border-radius:6px;border:0;background:#c0392b;color:#fff;cursor:pointer}
+#m{margin-top:12px;font-weight:bold}</style></head><body><div class="c">
+<h3>إعادة ضبط حساب المدير</h3>
+<p>تعيد هذه الصفحة حساب المدير إلى <b>admin</b> وكلمة المرور <b>admin123</b> ورمز الاسترجاع <b>123456</b>، وتبقى الفواتير والأصناف كما هي. يجب فتحها في نفس المتصفح الذي تستخدم فيه الموقع. احذف هذا الملف بعد الاستخدام.</p>
+<button id="b">إعادة الضبط</button><div id="m"></div><p><a href="index.html">الذهاب لصفحة الدخول</a></p></div>
+<script>
+document.getElementById('b').onclick=function(){var m=document.getElementById('m');
+try{localStorage.removeItem('alsb_lock');var s=localStorage.getItem('alam_alsabaka_v1');
+if(!s){m.textContent='لا توجد بيانات محفوظة في هذا المتصفح. افتح الموقع مباشرة وادخل بـ admin / admin123.';return}
+var d=JSON.parse(s);delete d.users;delete d.recovery;delete d.rsalt;d.sec=d.sec||[];d.sec.push({at:Date.now(),u:'-',ev:'إعادة ضبط حساب المدير من صفحة الطوارئ',d:''});
+localStorage.setItem('alam_alsabaka_v1',JSON.stringify(d));m.textContent='تمت إعادة الضبط. ادخل الآن بـ admin / admin123.'}
+catch(e){m.textContent='تعذر الوصول للتخزين: '+e.message}};
+</script></body></html>
