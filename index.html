@@ -10,11 +10,12 @@
 </head>
 <body class="lock">
 <div id="login"><div class="card lg"><h2 style="text-align:center;margin:0">🔧 عالم السباكة</h2>
- <div id="lform"><input id="lu" placeholder="اسم المستخدم" autocomplete="username"><input id="lp" type="password" placeholder="كلمة المرور" autocomplete="current-password"><button class="p" id="lbtn">دخول</button><a href="#" id="lforgot">نسيت كلمة مرور المدير؟</a><div id="lmsg" class="hint"></div><div class="hint">تأكد أن لغة الكيبورد إنجليزي، وأن الاسم بدون مسافات.</div></div>
+ <div id="lform"><input id="lu" placeholder="اسم المستخدم" autocomplete="off" autocapitalize="off"><input id="lp" type="password" placeholder="كلمة المرور" autocomplete="new-password"><label class="hint"><input type="checkbox" id="lshow"> إظهار كلمة المرور</label><button class="p" id="lbtn">دخول</button><a href="#" id="lforgot">نسيت كلمة مرور المدير؟</a><div id="lmsg" class="hint"></div><div class="hint">تأكد أن لغة الكيبورد إنجليزي، وأن الاسم بدون مسافات.</div></div>
  <div id="cform" hidden><b>يجب تغيير البيانات الافتراضية</b><input id="cn1" type="password" placeholder="كلمة مرور جديدة (6 أحرف)"><input id="cn2" type="password" placeholder="تأكيد كلمة المرور"><input id="cr" type="password" placeholder="رمز استرجاع جديد (6 أحرف)"><button class="p" id="cbtn">حفظ والدخول</button><div id="cmsg" class="hint"></div></div>
+ <div class="hint" style="text-align:center">الإصدار 3.3</div>
  <div id="rform" hidden><b>إعادة كلمة مرور المدير</b><input id="fu" placeholder="اسم المدير"><input id="fc" type="password" placeholder="رمز الاسترجاع"><input id="fp" type="password" placeholder="كلمة المرور الجديدة"><button class="p" id="rbtn">إعادة التعيين</button><button id="rback">رجوع</button><div id="rmsg" class="hint"></div></div>
 </div></div>
-<header>🔧 عالم السباكة <span id="who" style="font-size:13px;font-weight:normal"></span> <button id="logout" style="float:left;font-size:13px">تسجيل الخروج</button></header>
+<header>🔧 عالم السباكة <small style="font-size:11px;font-weight:normal">v3.3</small> <span id="who" style="font-size:13px;font-weight:normal"></span> <button id="logout" style="float:left;font-size:13px">تسجيل الخروج</button></header>
 <nav id="nav"></nav>
 <main>
 <section class="v on" id="v-home"><div class="card"><h2 style="text-align:center">🔧 مرحباً بك في عالم السباكة</h2><div class="grid" id="homegrid"></div><p id="homesec" class="hint" style="text-align:center"></p></div></section>
@@ -27,7 +28,7 @@
  <div class="card">
   <div class="row"><b id="invno"></b><span class="hint" id="invdate"></span></div>
   <div class="row"><label>العميل</label><select id="cust"></select><label>المندوب</label><select id="rep"></select><input id="nc" placeholder="عميل جديد" style="width:130px"><input id="ncp" placeholder="الهاتف" style="width:100px"><button id="addc">＋ إضافة عميل</button></div>
-  <div class="row"><label>الصنف</label><select id="item"></select><label>الكمية (F3)</label><input id="qty" type="number" min="1" value="1" style="width:80px"><button class="p" id="add">إضافة (Enter)</button></div>
+  <div class="row"><label>الصنف</label><input id="isf" placeholder="بحث عن صنف" style="width:130px"><select id="item"></select><label>الكمية (F3)</label><input id="qty" type="number" min="1" value="1" style="width:80px"><button class="p" id="add">إضافة (Enter)</button></div>
   <div class="tw"><table><thead><tr><th>#</th><th>الصنف</th><th>الكمية</th><th>السعر</th><th>الإجمالي</th></tr></thead><tbody id="lines"></tbody></table></div>
   <div class="hint" style="margin-top:8px">الخصم من تبويب الخصومات (F4)</div>
   <div class="row"><span>الإجمالي: <span id="sub">0</span></span><span>الخصم: <span id="dv">0</span></span><span class="tot">الصافي: <span id="net">0</span> ج.م</span></div>
@@ -39,8 +40,8 @@
 <section class="v" id="v-custs"></section>
 <section class="v" id="v-reps"></section>
 <section class="v" id="v-day">
- <div class="card"><div class="row"><label>التاريخ</label><input type="date" id="dday"><b id="dtot"></b><button class="d" id="jdel">حذف المحدد (Delete)</button></div>
- <div class="tw"><table><thead><tr><th>رقم</th><th>الوقت</th><th>العميل</th><th>المندوب</th><th>الصافي</th><th></th></tr></thead><tbody id="dbody"></tbody></table></div></div>
+ <div class="card"><div class="row"><label>التاريخ</label><input type="date" id="dday"><b id="dtot"></b><button id="jview">عرض المحدد</button><button class="d" id="jdel">حذف المحدد (Delete)</button></div>
+ <div class="tw"><table><thead><tr><th>رقم</th><th>الوقت</th><th>العميل</th><th>المندوب</th><th>الصافي</th><th></th></tr></thead><tbody id="dbody"></tbody></table></div></div><div class="card" id="jinv" hidden></div>
 </section>
 <section class="v" id="v-sec"><div class="card"><h3>🛡️ سجل الأمان</h3><p id="secsum" class="hint"></p>
  <div class="row"><button id="sexp">تصدير السجل</button><button class="d" id="sclr">مسح السجل</button></div>

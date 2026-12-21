@@ -1,3 +1,24 @@
+const CATALOG=(()=>{
+const g=(b,s,u='قطعة')=>s.map(x=>[b+' '+x,u]),L=(a)=>a.map(x=>[x,'قطعة']);
+const I=['½"','¾"','1"','1¼"','1½"','2"'],S4=['2"','3"','4"','6"'],M=['20','25','32','40','50','63'].map(x=>x+' مم'),M5=M.slice(0,5),M4=M.slice(0,4);
+const TH=['20×½"','25×¾"','32×1"'];
+return[
+['صرف PVC',[...g('ماسورة صرف PVC',S4),...g('كوع صرف 90°',S4),...g('كوع صرف 45°',S4),...g('تيه صرف',S4),...g('تيه صرف مخفض',['4×2"','4×3"','6×4"']),...g('جلبة وصلة صرف',S4),...g('مخفض صرف',['3×2"','4×2"','4×3"','6×4"']),...g('سدادة صرف',S4),...g('سيفون أرضي (بيبة)',['2"','3"','4"']),...g('صفاية أرضية',['10×10 سم','15×15 سم','20×20 سم']),...L(['فتحة تنظيف (كليانتو) 4"','غطاء بالوعة','فتحة تهوية صرف','مصفاة سقف (صفاية سطح)']),['ماسورة صرف مرنة','متر']]],
+['مواسير وتوصيلات PPR',[...g('ماسورة PPR',M),...g('كوع PPR 90°',M5),...g('كوع PPR 45°',M5),...g('تيه PPR',M5),...g('جلبة PPR',M5),...g('مخفض PPR',['25×20 مم','32×20 مم','32×25 مم','40×32 مم','50×40 مم','63×50 مم']),...g('سدادة PPR',M4),...g('كوع PPR بسن داخلي',TH),...g('كوع PPR بسن خارجي',TH),...g('وصلة PPR بسن داخلي',TH),...g('وصلة PPR بسن خارجي',TH),...g('تيه PPR بسن داخلي',['20×½"','25×¾"']),...g('محبس PPR',M4),...g('كوبري PPR',['20 مم','25 مم']),...g('يونيون PPR',M4),...g('قاعدة تثبيت PPR',M4),...L(['ماكينة لحام PPR','مقص ماسورة PPR','قاطع ماسورة PPR'])]],
+['مواسير مياه PVC و PE',[...g('ماسورة PVC ضغط',I),...g('كوع PVC ضغط',I.slice(0,5)),...g('تيه PVC ضغط',I.slice(0,5)),...g('جلبة PVC ضغط',I.slice(0,5)),...g('ماسورة بولي إيثيلين PE',['20 مم','25 مم','32 مم','50 مم','63 مم'],'متر'),...g('خرطوم مياه',['½"','¾"','1"'],'متر'),['خرطوم ري','متر']]],
+['حديد مجلفن',[...g('ماسورة مجلفنة',I),...g('كوع مجلفن',I),...g('تيه مجلفن',I),...g('جلبة مجلفنة',I),...g('نبل مجلفن',I),...g('سدادة مجلفنة',I),...g('يونيون مجلفن',I.slice(0,5)),...g('مخفض مجلفن',['¾×½"','1×½"','1×¾"','1¼×1"','1½×1¼"','2×1½"'])]],
+['وصلات نحاس',[...g('نبل نحاس',I.slice(0,3)),...g('كوع نحاس',I.slice(0,3)),...g('تيه نحاس',I.slice(0,3)),...g('جلبة نحاس',I.slice(0,3)),...g('يونيون نحاس',I.slice(0,4)),...g('مخفض نحاس',['¾×½"','1×¾"']),...L(['وصلة خلاط نحاس','وصلة زاوية ½" نحاس'])]],
+['المحابس',[...g('محبس بوابة نحاس',I),...g('محبس كروي (بلية) نحاس',I.slice(0,4)),...g('محبس زاوية (أنجل)',['½"','¾"']),...g('محبس عدم رجوع (شيك فالف)',I.slice(0,4)),...g('محبس عائم (فلوتر)',['½"','¾"','1"']),...g('محبس ري / حديقة',['½"','¾"']),...L(['محبس سخان','محبس غاز','محبس تفريغ','محبس شاطف','محبس خلاط تحكم','محبس طفاية حريق'])]],
+['الحنفيات والخلاطات والدش',L(['حنفية مطبخ','حنفية حوض','حنفية حديقة','حنفية غسالة','حنفية بيب (بلدي)','خلاط مطبخ','خلاط حوض','خلاط حوض عالي','خلاط دش (حائط)','خلاط بانيو','خلاط بيديه','خلاط مخفي (غاطس)','دش يد','دش رأس ثابت (أمطار)','خرطوم دش 1.5 م','خرطوم دش 2 م','حامل دش','شطاف كامل','رأس شطاف','خرطوم شطاف','قاعدة حامل دش'])],
+['الأدوات الصحية',L(['حوض مغسلة (حوض يد)','قاعدة حوض','حوض زاوية','حوض مطبخ استانلس مفرد','حوض مطبخ استانلس مزدوج','حوض مطبخ جرانيت','مرحاض إفرنجي (كرسي حمام)','مرحاض شرقي (بلدي)','خزان طرد علوي','خزان طرد واطي','خزان طرد مخفي','غطاء مرحاض','بيديه','مبولة','بانيو','حوض غسيل (جلي)','حوض وضوء','كابينة دش'])],
+['ملحقات الخزانات والسيفونات',[...L(['طقم داخلي لخزان الطرد','عائم خزان الطرد','زر طرد خزان','وصلة خزان الطرد','جوان خزان الطرد','سيفون حوض (بي تراب)','سيفون مطبخ','سيفون بانيو','مصرف حوض','وصلة سيفون مرنة','وصلة مرحاض مرنة (كوع صرف)','بيبة حوض','مصفاة حوض مطبخ','مصفاة حوض غسيل']),...g('خرطوم مضفر (توصيلة)',['30 سم','40 سم','50 سم','60 سم'])]],
+['السخانات والطلمبات والخزانات',[...g('سخان كهرباء',['30 لتر','50 لتر','80 لتر','100 لتر']),...g('سخان غاز',['6 لتر','10 لتر']),...g('طلمبة مياه',['½ حصان','¾ حصان','1 حصان','1½ حصان']),...g('خزان مياه فايبر',['500 لتر','1000 لتر','2000 لتر','3000 لتر']),...g('خزان مياه بلاستيك',['500 لتر','1000 لتر','2000 لتر']),...L(['سخان شمسي','سخان فوري','ثرموستات سخان','عنصر تسخين سخان','أنود مغنسيوم سخان','محبس أمان سخان','طلمبة رفع (بوستر)','طلمبة غاطسة','طلمبة صرف','خزان ضغط','مفتاح ضغط (بريشر سويتش)','مانومتر','منظم ضغط مياه','فلتر مياه','فلتر مياه 3 مراحل','فلتر مياه 5 مراحل','شمعة فلتر','عداد مياه ½"','عداد مياه ¾"','عداد مياه 1"','عائم كهربائي'])]],
+['مستلزمات التركيب',[['شريط تفلون','لفة'],['خيط كتان سباكة','لفة'],['معجون سباكة','علبة'],['سيليكون سباكة','أنبوبة'],['سيليكون شفاف','أنبوبة'],['غراء PVC (لصق مواسير)','علبة'],['مزيل صدأ ومشحم','علبة'],['شريط لاصق عازل','لفة'],...L(['جوان مطاط','جوان خراطيم','خاتم مطاط (أورنج)','قاعدة تثبيت خلاط','شفة تثبيت مرحاض (فلنشة)','حلقة شمع مرحاض','براغي نحاس']),['مسامير ربط مرحاض','طقم'],...g('كلبس تثبيت مواسير',['½"','¾"','1"','2"','4"']),...g('براغي وفيشر تثبيت',['6 مم','8 مم'],'علبة')]],
+['العدد والأدوات',[...g('مفتاح ربط إنجليزي',['8"','10"','12"']),...g('مفتاح مواسير (استلسون)',['14"','18"','24"','36"']),...g('كماشة',['8"','10"']),...L(['كماشة قفل','كماشة سباكة (بلير)','مفتاح سلسلة','منشار حديد','شفرة منشار حديد','منشار مواسير PVC','قاطع مواسير نحاس','قاطع مواسير PVC','قاطع مواسير حديد','مبرد حديد','مثقاب (دريل)','بنط حفر','شريط قياس 5 م','ميزان مياه','شاكوش','إزميل','مفتاح خلاط','مضخة تسليك يدوية (بلنجر)','كابل تسليك 5 م','كابل تسليك 10 م','ماكينة تسليك مجاري','مشعل لحام']),...['مفتاح ألن','طقم مفكات','مفتاح بوكس','طقم قلاووظ مواسير','طقم لحام نحاس'].map(x=>[x,'طقم']),['لحام قصدير','لفة'],['سلك تسليك','متر']]],
+['إكسسوارات الحمام',L(['حامل ورق تواليت','حامل فرشاة تواليت','علاقة فوط','حامل فوط','صابونية','حامل مناديل','رف زجاج','مرآة حمام','ستارة دش','شماعة ملابس','سلة مهملات حمام','طقم إكسسوارات حمام كامل'])],
+['كيماويات ومنظفات',['مادة تسليك مجاري','مزيل جير وترسبات','مبيد حشرات صرف','مزيل صدأ','معطر مجاري'].map(x=>[x,'عبوة'])]
+]})();
+
 const $=s=>document.querySelector(s);
 const KEY='alam_alsabaka_v1';
 let D={items:[{id:1,name:'خلاط مياه',price:350},{id:2,name:'ماسورة PVC 4 بوصة',price:85},{id:3,name:'سيفون حوض',price:60}],custs:[{id:1,name:'عميل نقدي',phone:''}],reps:[{id:1,name:'بدون مندوب',phone:''}],invs:[],next:1};
@@ -19,7 +40,7 @@ function show(t){if((t=='users'||t=='sec')&&(!me||me.role!='admin'))return;tab=t
  if(t=='items'||t=='custs'||t=='reps')dir(t);if(t=='day')day();if(t=='store')stats();if(t=='users')users();if(t=='sec')secView();if(t=='home')homeSec()}
 function opts(){const o=(a,f)=>a.map(x=>`<option value="${x.id}">${esc(f(x))}</option>`).join('');
  const c=$('#cust').value,r=$('#rep').value,i=$('#item').value;
- $('#cust').innerHTML=o(D.custs,x=>x.name);$('#rep').innerHTML=o(D.reps,x=>x.name);$('#item').innerHTML=o(D.items,x=>x.name+(x.unit?' ('+x.unit+')':'')+' — '+(x.cprice>0?x.cprice:x.price));
+ $('#cust').innerHTML=o(D.custs,x=>x.name);$('#rep').innerHTML=o(D.reps,x=>x.name);$('#item').innerHTML=o(D.items.filter(x=>{const q=(($('#isf')||{}).value||'').trim();return !q||(x.name+(x.code||'')).includes(q)}),x=>x.name+(x.unit?' ('+x.unit+')':'')+' — '+(x.cprice>0?x.cprice:x.price));
  if(c)$('#cust').value=c;if(r)$('#rep').value=r;if(i)$('#item').value=i}
 function dir(k){if(k=='items')return itemsView();return peopleView(k);const lab={items:'الصنف',custs:'العميل',reps:'المندوب'}[k],sec=$('#v-'+k),it=k=='items';
  sec.innerHTML=`<div class="card"><h3>دليل ${{items:'الأصناف',custs:'العملاء',reps:'المندوبين'}[k]}</h3>
@@ -30,14 +51,14 @@ function dir(k){if(k=='items')return itemsView();return peopleView(k);const lab=
  $('#d_'+k).onclick=()=>delDir(k,dsel);
  sec.querySelectorAll('[data-del]').forEach(b=>b.onclick=e=>{e.stopPropagation();delDir(k,b.dataset.del)});
  sec.querySelectorAll('tbody tr').forEach(r=>r.onclick=()=>{dsel=r.dataset.id;sec.querySelectorAll('tbody tr').forEach(x=>x.classList.toggle('sel',x==r))})}
-function itemsView(){const sec=$('#v-items');let eid=null;
+function itemsView(){if(!D.catalogLoaded&&typeof CATALOG!='undefined')loadCatalog();const sec=$('#v-items');let eid=null;
  sec.innerHTML=`<div class="card"><h3>دليل الأصناف</h3>
  <div class="row"><input id="ic" placeholder="الكود" style="width:90px"><input id="in" placeholder="اسم الصنف" style="flex:1;min-width:150px"><input id="iu" placeholder="الوحدة (قطعة، متر…)" style="width:130px"><input id="ip" type="number" min="0" step="0.01" placeholder="السعر" style="width:100px"><input id="ip2" type="number" min="0" step="0.01" placeholder="سعر العميل" style="width:110px"></div>
- <div class="row"><button class="p" id="isave">إضافة صنف</button><button id="icancel" hidden>إلغاء التعديل</button><button class="d" id="d_items">حذف المحدد (Delete)</button><input id="isr" placeholder="بحث"></div>
- <div class="hint">اضغط على صنف لتعديله أو لتحديده للحذف.</div>
- <div class="tw"><table><thead><tr><th>الكود</th><th>الصنف</th><th>الوحدة</th><th>السعر</th><th>سعر العميل</th><th></th></tr></thead><tbody id="ibody"></tbody></table></div></div>`;
+ <div class="row"><button class="p" id="isave">إضافة صنف</button><button id="icancel" hidden>إلغاء التعديل</button><button id="icat">إضافة أصناف السباكة الجاهزة</button><button id="iexp">تصدير الأصناف (CSV)</button><button id="iimpb">استيراد أصناف (CSV)</button><input type="file" id="iimp" accept=".csv,text/csv" hidden><button class="d" id="d_items">حذف المحدد (Delete)</button><input id="isr" placeholder="بحث"></div>
+ <div class="hint">عدد الأصناف: ${D.items.length} — اضغط على صنف لتعديله أو لتحديده للحذف.</div>
+ <div class="tw"><table><thead><tr><th>الكود</th><th>الصنف</th><th>القسم</th><th>الوحدة</th><th>السعر</th><th>سعر العميل</th><th></th></tr></thead><tbody id="ibody"></tbody></table></div></div>`;
  const draw=()=>{const q=$('#isr').value.trim();
-  $('#ibody').innerHTML=D.items.filter(x=>!q||(x.name+(x.code||'')).includes(q)).map(x=>`<tr data-id="${x.id}" class="${x.id==dsel?'sel':''}"><td>${esc(x.code||'')}</td><td>${esc(x.name)}</td><td>${esc(x.unit||'')}</td><td>${x.price}</td><td>${x.cprice||''}</td><td><button class="d" data-del="${x.id}">حذف</button></td></tr>`).join('');
+  $('#ibody').innerHTML=D.items.filter(x=>!q||(x.name+(x.code||'')).includes(q)).map(x=>`<tr data-id="${x.id}" class="${x.id==dsel?'sel':''}"><td>${esc(x.code||'')}</td><td>${esc(x.name)}</td><td>${esc(x.cat||'')}</td><td>${esc(x.unit||'')}</td><td>${x.price}</td><td>${x.cprice||''}</td><td><button class="d" data-del="${x.id}">حذف</button></td></tr>`).join('');
   $('#ibody').querySelectorAll('tr').forEach(r=>r.onclick=()=>{dsel=r.dataset.id;const x=D.items.find(y=>y.id==dsel);eid=x.id;$('#ic').value=x.code||'';$('#in').value=x.name;$('#iu').value=x.unit||'';$('#ip').value=x.price;$('#ip2').value=x.cprice||'';$('#isave').textContent='حفظ التعديل';$('#icancel').hidden=false;draw()});
   $('#ibody').querySelectorAll('[data-del]').forEach(b=>b.onclick=e=>{e.stopPropagation();delDir('items',b.dataset.del)})};
  const reset=()=>{eid=null;['ic','in','iu','ip','ip2'].forEach(i=>$('#'+i).value='');$('#isave').textContent='إضافة صنف';$('#icancel').hidden=true;dsel=null;draw()};
@@ -45,6 +66,8 @@ function itemsView(){const sec=$('#v-items');let eid=null;
   const o={code:$('#ic').value.trim(),name:n,unit:$('#iu').value.trim(),price:+$('#ip').value||0,cprice:+$('#ip2').value||0};
   if(eid)Object.assign(D.items.find(x=>x.id==eid),o);else D.items.push({id:Date.now(),...o});
   save();opts();reset();$('#in').focus()};
+ $('#icat').onclick=()=>{const n=loadCatalog();alert('تمت إضافة '+n+' صنف جديد بدون أسعار. عدّل الأسعار من الجدول.');itemsView()};$('#iexp').onclick=exportItems;$('#iimpb').onclick=()=>$('#iimp').click();
+ $('#iimp').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const [a,u]=importItemsCsv(r.result);alert('تمت إضافة '+a+' صنف وتحديث '+u+' صنف');itemsView()}catch(x){alert('ملف غير صالح: '+x.message)}};r.readAsText(f,'utf-8')};
  $('#icancel').onclick=reset;$('#isr').oninput=draw;$('#d_items').onclick=()=>delDir('items',dsel);
  ['ic','in','iu','ip','ip2'].forEach(i=>$('#'+i).onkeydown=e=>{if(e.key=='Enter')$('#isave').click()});
  draw()}
@@ -72,11 +95,30 @@ function personInvs(k,id){const x=D[k].find(y=>y.id==id);if(!x)return;const f=k=
  box.innerHTML=`<div class="card"><h3>فواتير ${esc(x.name)}</h3><div class="hint">عدد الفواتير: ${L.length} — الإجمالي: ${L.reduce((a,i)=>a+i.net,0).toFixed(2)} ج.م</div>
  <div class="tw"><table><thead><tr><th>رقم</th><th>التاريخ</th><th>الصافي</th><th></th></tr></thead><tbody>${L.map(i=>`<tr><td>${i.no}</td><td>${new Date(i.at).toLocaleString('ar-EG')}</td><td>${i.net.toFixed(2)}</td><td><button data-iv="${i.no}">عرض</button></td></tr>`).join('')}</tbody></table></div><div id="idet"></div></div>`;
  box.querySelectorAll('[data-iv]').forEach(b=>b.onclick=e=>{e.stopPropagation();invDetail(+b.dataset.iv)});box.scrollIntoView({behavior:'smooth'})}
-function invDetail(no){const i=D.invs.find(x=>x.no==no);if(!i)return;const c=D.custs.find(x=>x.id==i.cust),r=D.reps.find(x=>x.id==i.rep);
- $('#idet').innerHTML=`<hr><b>فاتورة رقم ${i.no}</b> — ${new Date(i.at).toLocaleString('ar-EG')}<br>العميل: ${esc(c?c.name:(i.cn||''))} — المندوب: ${esc(r?r.name:(i.rn||''))}${i.by?' — الكاشير: '+esc(i.by):''}
+function invDetail(no,t='#idet'){const i=D.invs.find(x=>x.no==no);if(!i)return;const c=D.custs.find(x=>x.id==i.cust),r=D.reps.find(x=>x.id==i.rep);
+ $(t).innerHTML=`<hr><b>فاتورة رقم ${i.no}</b> — ${new Date(i.at).toLocaleString('ar-EG')}<br>العميل: ${esc(c?c.name:(i.cn||''))} — المندوب: ${esc(r?r.name:(i.rn||''))}${i.by?' — الكاشير: '+esc(i.by):''}
  <div class="tw"><table><thead><tr><th>الصنف</th><th>الكمية</th><th>السعر</th><th>الإجمالي</th></tr></thead><tbody>${i.lines.map(l=>`<tr><td>${esc(l.name)}</td><td>${l.q}</td><td>${l.p}</td><td>${(l.q*l.p).toFixed(2)}</td></tr>`).join('')}</tbody></table></div>
- <p>الإجمالي: ${i.sub.toFixed(2)} — الخصم: ${i.dv.toFixed(2)} — <b>الصافي: ${i.net.toFixed(2)} ج.م</b></p><button class="p" id="ipr">طباعة الفاتورة</button>`;
- $('#ipr').onclick=()=>doPrint(i)}
+ <p>الإجمالي: ${i.sub.toFixed(2)} — الخصم: ${i.dv.toFixed(2)} — <b>الصافي: ${i.net.toFixed(2)} ج.م</b></p><button class="p ipr">طباعة الفاتورة</button>`;
+ $(t).querySelector('.ipr').onclick=()=>doPrint(i)}
+function csvParse(t,d){const rows=[];let r=[],c='',q=false;t=t.replace(/^\uFEFF/,'');
+ for(let i=0;i<t.length;i++){const ch=t[i];if(q){if(ch=='"'){if(t[i+1]=='"'){c+='"';i++}else q=false}else c+=ch}
+  else if(ch=='"')q=true;else if(ch==d){r.push(c);c=''}else if(ch=='\n'||ch=='\r'){if(ch=='\r'&&t[i+1]=='\n')i++;r.push(c);c='';if(r.some(x=>x!==''))rows.push(r);r=[]}else c+=ch}
+ r.push(c);if(r.some(x=>x!==''))rows.push(r);return rows}
+function exportItems(){const q=v=>'"'+String(v==null?'':v).replace(/"/g,'""')+'"';
+ const rows=[['الكود','الصنف','القسم','الوحدة','السعر','سعر العميل'],...D.items.map(x=>[x.code,x.name,x.cat,x.unit,x.price,x.cprice])];
+ dl2('items.csv','\uFEFF'+rows.map(r=>r.map(q).join(',')).join('\r\n'),'text/csv;charset=utf-8')}
+function dl2(n,t,m){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:m}));a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+function importItemsCsv(t){const d=(t.split(/\r?\n/)[0].split(';').length>t.split(/\r?\n/)[0].split(',').length)?';':',';
+ let rows=csvParse(t,d);if(rows.length&&(rows[0][0]=='الكود'||rows[0][1]=='الصنف'))rows=rows.slice(1);
+ let a=0,u=0,seq=D.items.length;
+ rows.forEach(r=>{const name=(r[1]||'').trim();if(!name)return;const x=D.items.find(y=>y.name==name),nz=v=>v!=null&&String(v).trim()!=='';
+  const price=nz(r[4])?+r[4]||0:null,cp=nz(r[5])?+r[5]||0:null;
+  if(x){if(nz(r[0]))x.code=r[0].trim();if(nz(r[2]))x.cat=r[2].trim();if(nz(r[3]))x.unit=r[3].trim();if(price!=null)x.price=price;if(cp!=null)x.cprice=cp;u++}
+  else{D.items.push({id:Date.now()+(++a)+u,code:nz(r[0])?r[0].trim():'S'+String(++seq).padStart(3,'0'),name,cat:(r[2]||'').trim(),unit:(r[3]||'').trim(),price:price||0,cprice:cp||0})}});
+ slog('استيراد أصناف من ملف','أضيف '+a+' وحُدّث '+u);save();opts();return[a,u]}
+function loadCatalog(){let n=0,seq=D.items.length;const have=new Set(D.items.map(x=>x.name));
+ CATALOG.forEach(([cat,L])=>L.forEach(([name,unit])=>{if(have.has(name))return;have.add(name);D.items.push({id:Date.now()+(++n),code:'S'+String(++seq).padStart(3,'0'),name,unit,price:0,cprice:0,cat})}));
+ D.catalogLoaded=1;save();opts();return n}
 function delDir(k,id){if(!id){alert('اختر صفاً أولاً');return}if(!confirm('حذف؟'))return;const o=D[k].find(x=>x.id==id);slog('حذف من دليل '+({items:'الأصناف',custs:'العملاء',reps:'المندوبين'}[k]),o?o.name:'');D[k]=D[k].filter(x=>x.id!=id);dsel=null;save();opts();dir(k)}
 function calc(){const s=cur.reduce((a,l)=>a+l.q*l.p,0),d=+$('#disc').value||0;
  let dv=$('#dtype').value=='p'?s*d/100:d;dv=Math.min(dv,s);
@@ -106,11 +148,13 @@ async function saveInv(pr){if(!cur.length){alert('الفاتورة فارغة');
  if(pr)doPrint(inv);newScreen()}
 function dl(n,t){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'application/json'}));a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 function day(){const d=$('#dday').value;const L=D.invs.filter(i=>new Date(i.at).toLocaleDateString('en-CA')==d||new Date(i.at).toISOString().slice(0,10)==d);const adm=me&&me.role=='admin';
- $('#dbody').innerHTML=L.map(i=>`<tr data-no="${i.no}" class="${i.no==jsel?'sel':''}"><td>${i.no}</td><td>${new Date(i.at).toLocaleTimeString('ar-EG')}</td><td>${esc((D.custs.find(x=>x.id==i.cust)||{}).name||i.cn||'')}</td><td>${esc((D.reps.find(x=>x.id==i.rep)||{}).name||i.rn||'')}</td><td>${i.net.toFixed(2)}</td><td>${adm?`<button class="d" data-jd="${i.no}">حذف</button>`:''}</td></tr>`).join('');
+ $('#dbody').innerHTML=L.map(i=>`<tr data-no="${i.no}" class="${i.no==jsel?'sel':''}"><td>${i.no}</td><td>${new Date(i.at).toLocaleTimeString('ar-EG')}</td><td>${esc((D.custs.find(x=>x.id==i.cust)||{}).name||i.cn||'')}</td><td>${esc((D.reps.find(x=>x.id==i.rep)||{}).name||i.rn||'')}</td><td>${i.net.toFixed(2)}</td><td><button data-jv="${i.no}">عرض</button> ${adm?`<button class="d" data-jd="${i.no}">حذف</button>`:''}</td></tr>`).join('');
  $('#dtot').textContent='عدد: '+L.length+' — الإجمالي: '+L.reduce((a,i)=>a+i.net,0).toFixed(2)+' ج.م';
  document.querySelectorAll('#dbody tr').forEach(r=>r.onclick=()=>{jsel=+r.dataset.no;day()});
+ document.querySelectorAll('[data-jv]').forEach(b=>b.onclick=e=>{e.stopPropagation();showJ(+b.dataset.jv)});
  document.querySelectorAll('[data-jd]').forEach(b=>b.onclick=e=>{e.stopPropagation();delInv(+b.dataset.jd)})}
-function delInv(no){if(!me||me.role!='admin'){alert('حذف اليوميات من صلاحية المدير');return}if(!no){alert('اختر فاتورة أولاً');return}if(!confirm('حذف الفاتورة رقم '+no+'؟'))return;slog('حذف فاتورة','رقم '+no);D.invs=D.invs.filter(i=>i.no!=no);jsel=null;save();day()}
+function showJ(no){const el=$('#jinv');el.hidden=false;invDetail(no,'#jinv');el.scrollIntoView({behavior:'smooth'})}
+function delInv(no){if(!me||me.role!='admin'){alert('حذف اليوميات من صلاحية المدير');return}if(!no){alert('اختر فاتورة أولاً');return}if(!confirm('حذف الفاتورة رقم '+no+'؟'))return;slog('حذف فاتورة','رقم '+no);D.invs=D.invs.filter(i=>i.no!=no);jsel=null;$('#jinv').hidden=true;save();day()}
 $('#dday').value=new Date().toLocaleDateString('en-CA');$('#dday').onchange=day;
 function stats(){$('#stats').textContent=`الأصناف: ${D.items.length} — العملاء: ${D.custs.length} — المندوبون: ${D.reps.length} — الفواتير: ${D.invs.length} — الحجم: ${(JSON.stringify(D).length/1024).toFixed(1)} ك.ب`}
 $('#pick').onclick=async()=>{if(!window.showDirectoryPicker){alert('المتصفح لا يدعم اختيار مجلد. سيتم تنزيل نسخة الفاتورة إلى مجلد التنزيلات.');return}
@@ -128,7 +172,8 @@ document.addEventListener('keydown',e=>{if(!me)return;const k=e.key;
 const PW={'80':['72mm','12px'],'58':['48mm','10.5px'],'a4':['190mm','15px']};
 let paper='80';try{paper=localStorage.getItem('alsb_paper')||'80'}catch(e){}
 $('#paper').value=paper;$('#paper').onchange=e=>{paper=e.target.value;try{localStorage.setItem('alsb_paper',paper)}catch(x){}};
-$('#jdel').onclick=()=>delInv(jsel);
+if($('#isf'))$('#isf').oninput=()=>opts();
+$('#jdel').onclick=()=>delInv(jsel);$('#jview').onclick=()=>jsel?showJ(jsel):alert('اختر فاتورة أولاً');
 $('#addc').onclick=()=>{const n=$('#nc').value.trim();if(!n)return;const c={id:Date.now(),name:n,phone:$('#ncp').value.trim()};D.custs.push(c);save();opts();$('#cust').value=c.id;$('#nc').value=$('#ncp').value=''};
 $('#nc').onkeydown=e=>{if(e.key=='Enter')$('#addc').click()};
 const mem={};
@@ -161,12 +206,14 @@ async function doLogin2(){const m=lockedMsg();if(m){$('#lmsg').textContent=m;ret
   const needP=pw=='admin123',needR=u.role=='admin'&&await chkRec('123456');
   if(needP||needR){pend=u;$('#cn1').hidden=$('#cn2').hidden=!needP;$('#cr').hidden=!needR;$('#lform').hidden=true;$('#cform').hidden=false;return}
   enter(u)}
- else{fail('فشل دخول',name);$('#lmsg').textContent=lockedMsg()||'اسم المستخدم أو كلمة المرور غير صحيحة'}}
+ else{fail('فشل دخول',name);const s=lk();$('#lmsg').textContent=lockedMsg()||('اسم المستخدم أو كلمة المرور غير صحيحة. المحاولات المتبقية قبل القفل: '+(5-(s.n%5)))}}
 $('#cbtn').onclick=async()=>{const u=pend;if(!u)return;const a=$('#cn1').value,b=$('#cn2').value,r=$('#cr').value,np=!$('#cn1').hidden,nr=!$('#cr').hidden;
  if(np&&(a.length<6||a=='admin123'||a!=b)){$('#cmsg').textContent='كلمة المرور 6 أحرف على الأقل، وغير الافتراضية، والتأكيد مطابق';return}
  if(nr&&(r.length<6||r=='123456')){$('#cmsg').textContent='رمز الاسترجاع 6 أحرف على الأقل وغير الافتراضي';return}
  if(np){await setPw(u,a);slog('تغيير كلمة المرور الافتراضية','',u.name)}if(nr){await setRec(r);slog('تغيير رمز الاسترجاع الافتراضي','',u.name)}
  save();pend=null;$('#cform').hidden=true;$('#lform').hidden=false;['cn1','cn2','cr'].forEach(x=>$('#'+x).value='');$('#cmsg').textContent='';enter(u)};
+$('#lshow').onchange=e=>{$('#lp').type=e.target.checked?'text':'password'};
+['lu','lp'].forEach(id=>$('#'+id).addEventListener('input',()=>{$('#lmsg').textContent=/[\u0600-\u06FF]/.test($('#'+id).value)?'لغة الكيبورد عربي. غيّرها إلى English ثم أعد الكتابة':''}));
 $('#lbtn').onclick=doLogin;$('#lp').onkeydown=e=>{if(e.key=='Enter')doLogin()};$('#logout').onclick=()=>lock();
 $('#lforgot').onclick=e=>{e.preventDefault();$('#lform').hidden=true;$('#rform').hidden=false};
 $('#rback').onclick=()=>{$('#rform').hidden=true;$('#lform').hidden=false};
@@ -189,4 +236,4 @@ function homeSec(){const el=$('#homesec');if(!me||me.role!='admin'){el.textConte
 $('#sexp').onclick=()=>dl('security-log.json',JSON.stringify(D.sec||[],null,2));
 $('#sclr').onclick=()=>{if(!me||me.role!='admin'||!confirm('مسح سجل الأمان؟'))return;D.sec=[];slog('مسح سجل الأمان');secView()};
 let stOk=true;try{localStorage.setItem('_t','1');localStorage.removeItem('_t')}catch(e){stOk=false}
-opts();(async()=>{await initAuth();if(!stOk)$('#lmsg').textContent='تنبيه: المتصفح يمنع حفظ البيانات، افتح الموقع من متصفح كروم أو إيدج مباشرة.';const u=D.users.find(x=>x.name==SS.get('alsb_user'));u?enter(u):lock()})();
+opts();(async()=>{await initAuth();if(!D.catalogLoaded){try{loadCatalog()}catch(e){$('#lmsg').textContent='خطأ تحميل الأصناف: '+e.message}}if(!stOk)$('#lmsg').textContent='تنبيه: المتصفح يمنع حفظ البيانات، افتح الموقع من متصفح كروم أو إيدج مباشرة.';const u=D.users.find(x=>x.name==SS.get('alsb_user'));u?enter(u):lock()})();
